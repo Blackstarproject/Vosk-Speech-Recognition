@@ -1,5 +1,4 @@
 # Vosk-Speech-Recognition
-See the Read Me File....
 This application is designed as a robust and extensible voice assistant foundation. It's built on the principle of 
 Separation of Concerns, where each major function is handled by its own dedicated class. 
 This makes the code easier to manage, debug, and expand upon.
